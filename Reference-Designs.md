@@ -12,6 +12,11 @@ Our system will consist of a testing set-up to optmise growth nutrient requireme
 This is a overall diagram of the testing setup, 
 You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design) under **Rooftop Testing Setup 1**, and turn on and off layers using `CTRL + SHIFT + L`.
 
+### Bill of Materials
+[You can find the full BOM here](../blob/main/BOM)
+
+
+
 ## Auto-dosing Setup (Soil)
 
 ## Testing Setup (Hydroponic)
