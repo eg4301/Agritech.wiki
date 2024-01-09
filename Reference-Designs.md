@@ -10,7 +10,7 @@ Our system will consist of a testing set-up to optmise growth nutrient requireme
 ## Testing Setup (Soil)
 ![embed](https://github.com/eg4301/Agritech/assets/117057748/df737ca7-9be0-45a1-b464-e7584da2207f)
 This is a overall diagram of the testing setup, 
-You can find the draw.io of this file [here](../blob/main/Diagrams) under **Rooftop Testing Setup 1**, and turn on and off layers using `CTRL + SHIFT + L`.
+You can find the draw.io of this file [here](../blob/main/Diagrams/Ref design) under **Rooftop Testing Setup 1**, and turn on and off layers using `CTRL + SHIFT + L`.
 [I'm a relative reference to a repository file](../blob/master/LICENSE)
 
 ## Auto-dosing Setup (Soil)
