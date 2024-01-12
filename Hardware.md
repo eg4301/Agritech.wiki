@@ -19,9 +19,9 @@ I2C (Inter-Integrated Circuit) sensors represent a more advanced and versatile c
 One notable example of an I2C sensor is the [BMP280 Pressure and Temperature Sensor](https://www.dfrobot.com/product-2140.html), which provides accurate atmospheric pressure and temperature readings. Unlike analog sensors, I2C sensors transmit digital data, reducing susceptibility to interference and improving overall reliability.
   
 **Pros**  
-\+ Many devices use I2C communication
-\+ Digital output reduces susceptibility to noise and interference  
-\+ Can connect multiple sensors on one I2C port
+\+ Many devices use I2C communication  
+\+ Digital output reduces susceptibility to noise and interference   
+\+ Can connect multiple sensors on one I2C port  
 
 **Cons**  
 \- Generally more expensive than basic analog sensors  
@@ -34,14 +34,14 @@ RS485 (Recommended Standard 485) sensors belong to the family of sensors that us
 An exemplary RS485 sensor is the [MAX31865 RTD-to-Digital Converter](https://www.adafruit.com/product/3328), which interfaces with Resistance Temperature Detectors (RTDs) and provides accurate temperature readings. RS485 sensors are commonly found on industrial grade sensors, and tend to be more reliable and can even come pre-calibrated. 
   
 **Pros**  
-\+ Suitable for long-distance applications and 
-\+ More premium sensors are more reliable
-\+ Allows connecting of multiple sensors on a single network  
+\+ Suitable for long-distance applications  
+\+ More premium sensors are more reliable  
+\+ Allows connecting of multiple sensors on a single network   
 
 **Cons**  
 \- Generally higher cost compared to basic analog sensors  
 \- Requires additional components such as [MAX485 RS485-to-serial converters](https://www.circuitstate.com/tutorials/what-is-rs-485-how-to-use-max485-with-arduino-for-reliable-long-distance-serial-communication/) for implementation  
-\- More complex wiring and setup compared to simpler analog sensors
+\- More complex wiring and setup compared to simpler analog sensors  
   
 **_Note: It can be a good idea to have 1 higher end pre-calibrated sensor to calibrate other sensors against_**
 
@@ -52,24 +52,24 @@ However, it can suffer from precipitation or deposition, depending on the liquid
   
 **Pros**  
 \+ Most common pump, usually already integrated into watering system for many farms  
-\+ High flowrate, pressure can also go quite high
+\+ High flowrate, pressure can also go quite high  
 \+ Efficient  
 
 **Cons**  
-\- Cannot precisely control amount of water pumped
-\- May have issues transporting liquids with precipitates in it, may require cleaning
-\- Can be noisy
+\- Cannot precisely control amount of water pumped  
+\- May have issues transporting liquids with precipitates in it, may require cleaning  
+\- Can be noisy  
   
 ### Peristaltic Pumps  
 More common in industrial applications, these work by squeezing the liquid water through their tubes. They allow very precise control over amount of water pumped, and with additional components liquid flow-rate can also be precisely controlled. It also has no problem transporting precipitate and naturally creates very high pressure, hence it is suitable for dosing applications.   
 However, it usually has low flowrates, meaning it cannot be used to directly water crops in most cases. 
   
 **Pros**  
-\+ Precise control over water pumped
+\+ Precise control over water pumped  
 \+ Can pump precipitates  
 \+ High pressure system  
-\+ Fairly budget
+\+ Fairly budget  
 
 **Cons**  
-\- Maintenance is required (replacement of tubing)
-\- Low flowrate
+\- Maintenance is required (replacement of tubing)  
+\- Low flowrate  
