@@ -27,7 +27,25 @@ One notable example of an I2C sensor is the [BMP280 Pressure and Temperature Sen
 **Cons**  
 \- Generally more expensive than basic analog sensors  
 \- Implementation may require additional coding complexity compared to analog sensors  
+  
+### RS485 Sensors  
+  
+RS485 (Recommended Standard 485) sensors belong to the family of sensors that use a differential signalling communication protocol. RS485 allows for robust and reliable communication over long distances, making it suitable for applications where sensors are spread across larger areas. These sensors use twisted pair cables for communication and support multi-drop configurations, enabling the connection of multiple sensors on a single network.  
+  
+An exemplary RS485 sensor is the [MAX31865 RTD-to-Digital Converter](https://www.adafruit.com/product/3328), which interfaces with Resistance Temperature Detectors (RTDs) and provides accurate temperature readings. RS485 sensors are commonly found on industrial grade sensors, and tend to be more reliable and can even come pre-calibrated. 
+  
+**Pros**  
+\+ Suitable for long-distance applications and 
+\+ More premium sensors are more reliable
+\+ Allows connecting of multiple sensors on a single network  
 
+**Cons**  
+\- Generally higher cost compared to basic analog sensors  
+\- Requires additional components such as [MAX485 RS485-to-serial converters](https://www.circuitstate.com/tutorials/what-is-rs-485-how-to-use-max485-with-arduino-for-reliable-long-distance-serial-communication/) for implementation  
+\- More complex wiring and setup compared to simpler analog sensors
+  
+**_Note: It can be a good idea to have 1 higher end sensor to calibrate your other sensors against_**
+  
 ## Actuation Setup
 
 To be updated
