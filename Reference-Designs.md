@@ -15,6 +15,11 @@ You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design)
 ### Bill of Materials
 [You can find the full BOM here](../blob/main/BOM)
 
+### Component selection  
+**Sensor**  
+asdasd  
+**Pump**   
+asdasd
 
 
 ## Auto-dosing Setup (Soil)
