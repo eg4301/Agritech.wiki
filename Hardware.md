@@ -43,4 +43,33 @@ An exemplary RS485 sensor is the [MAX31865 RTD-to-Digital Converter](https://www
 \- Requires additional components such as [MAX485 RS485-to-serial converters](https://www.circuitstate.com/tutorials/what-is-rs-485-how-to-use-max485-with-arduino-for-reliable-long-distance-serial-communication/) for implementation  
 \- More complex wiring and setup compared to simpler analog sensors
   
-**_Note: It can be a good idea to have 1 higher end sensor to calibrate your other sensors against_**
+**_Note: It can be a good idea to have 1 higher end pre-calibrated sensor to calibrate other sensors against_**
+
+# Pumps  
+### Centrifugal Pumps  
+Most pumps, including aquarium pumps, are centrifugal pumps. They are good for transporting large amounts of water, but is not precise with the amount of water it delivers.
+However, it can suffer from precipitation or deposition, depending on the liquid that it pumps. If any additives are in the liquid, make sure to thoroughly mix the solution and keep it diluted to prevent precipitation.
+  
+**Pros**  
+\+ Most common pump, usually already integrated into watering system for many farms  
+\+ High flowrate, pressure can also go quite high
+\+ Efficient  
+
+**Cons**  
+\- Cannot precisely control amount of water pumped
+\- May have issues transporting liquids with precipitates in it, may require cleaning
+\- Can be noisy
+  
+### Peristaltic Pumps  
+More common in industrial applications, these work by squeezing the liquid water through their tubes. They allow very precise control over amount of water pumped, and with additional components liquid flow-rate can also be precisely controlled. It also has no problem transporting precipitate and naturally creates very high pressure, hence it is suitable for dosing applications.   
+However, it usually has low flowrates, meaning it cannot be used to directly water crops in most cases. 
+  
+**Pros**  
+\+ Precise control over water pumped
+\+ Can pump precipitates  
+\+ High pressure system  
+\+ Fairly budget
+
+**Cons**  
+\- Maintenance is required (replacement of tubing)
+\- Low flowrate
