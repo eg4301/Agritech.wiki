@@ -9,7 +9,7 @@ Our system will consist of a testing set-up to optimise growth nutrient requirem
 
 ## Testing Setup (Soil)
 ![embed](https://github.com/eg4301/Agritech/assets/117057748/df737ca7-9be0-45a1-b464-e7584da2207f)
-The purpose of this set up is to find the **optimum nutrition** required by your crop by your **soil type**, at various **stages** of plant growth.  
+The purpose of this set up is to find the **optimum nutrition** required by your crop by your **soil type**, at various **stages** of plant growth.   
   
 You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design) under **Rooftop Testing Setup 1**, and turn on and off layers using `CTRL + SHIFT + L`.
 
