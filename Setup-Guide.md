@@ -9,12 +9,13 @@ Introduction
 This guide outlines the steps to set up AWS IoT Core for IoT sensors and connect them to a DynamoDB table for data storage. Follow these instructions to seamlessly integrate your IoT devices with AWS services.
 
 Table of Contents
-1. [Create an AWS IoT Thing]
-2. [Set Up IoT Core Rules]
-3. [Configure IoT Sensors]
-4. [Create a DynamoDB Table]
-5. [Create Lambda Function]
-6. [Test the Setup]
+1. Create an AWS IoT Thing
+2. Set Up IoT Core Rules
+3. Configure IoT Sensors
+4. Create a DynamoDB Table
+5. Create Lambda Function
+6. Test the Setup
+
 
 1. Create an AWS IoT Thing
 Follow the official documentation to create an AWS IoT Thing for each of your IoT sensors.
