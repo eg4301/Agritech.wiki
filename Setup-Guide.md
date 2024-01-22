@@ -4,8 +4,6 @@ WIP
 
 # Software (AWS)
 
-## Setting up IoT Core for IoT Sensors and DynamoDB Table
-
 ### Introduction
 This guide outlines the steps to set up AWS IoT Core for IoT sensors and connect them to a DynamoDB table for data storage. Follow these instructions to seamlessly integrate your IoT devices with AWS services.
 
