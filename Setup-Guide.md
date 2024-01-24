@@ -5,7 +5,9 @@ WIP
 # Software (AWS)
 
 ### Introduction
-This guide outlines the steps to set up AWS IoT Core for IoT sensors and connect them to a DynamoDB table for data storage. Follow these instructions to seamlessly integrate your IoT devices with AWS services. You can also reference and modify the code used in our reference design under sections 2,3,5 in the github for your own usage.
+The software guide features a two-pronged approach - integrating IoT sensor data from AWS IoT core to a DynamoDB table, before subsequently indexing and displaying that data on AWS OpenSearch to build a fully customizable dashboard. The guide comprises of 5 sections - IoT Core, DynamoDB, Lambda Function, OpenSearch Domain and OpenSearch Dashboard.
+
+You can also reference and modify the code used in our reference design under sections 2,3,5 in the github for your own usage.
 
 ### Table of Contents
 1. Create an AWS IoT Thing
