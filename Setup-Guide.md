@@ -5,9 +5,9 @@ WIP
 # Software (AWS)
 
 ### Introduction
-The software guide features a two-pronged approach - integrating IoT sensor data from AWS IoT core to a DynamoDB table, before subsequently indexing and displaying that data on AWS OpenSearch to build a fully customizable dashboard. The guide comprises of 5 sections - IoT Core, DynamoDB, Lambda Function, OpenSearch Domain and OpenSearch Dashboard.
+The software guide features a two-pronged approach - integrating IoT sensor data from AWS IoT core to a DynamoDB table, before subsequently indexing and displaying that data on AWS OpenSearch to build a fully customizable dashboard. The guide comprises 5 sections - IoT Core, DynamoDB, Lambda Function, OpenSearch Domain and OpenSearch Dashboard.
 
-You can also reference and modify the code used in our reference design under in the github for your own usage.
+You can also reference and modify the code used in our reference design under GitHub for your own usage.
 
 ## Table of Contents
 1. IOT Core
@@ -39,9 +39,11 @@ Set up a Lambda function to process incoming data from IoT Core and insert it in
 
 [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html)
 
-### 4. Opensearch Domain
+### 4. OpenSearch Domain
 
-### 5. Opensearch Dashboard
+
+
+### 5. OpenSearch Dashboard
 
 ### 6. Test the Setup
 Verify that your IoT sensors are sending data to AWS IoT Core, and that the data is being stored in the DynamoDB table. Use AWS CloudWatch and DynamoDB Console for monitoring.
