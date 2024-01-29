@@ -22,9 +22,29 @@ Follow the official documentation to create an AWS IoT Thing for each of your Io
 
 [AWS IOT Core Documentation](https://docs.aws.amazon.com/iot/latest/developerguide/iot-moisture-setup.html)
 
+Start connecting to the esp32 boards by setting up connections through the IOT core side menu under Manage and All devices
+![image](https://github.com/eg4301/Agritech/assets/50872679/1b6d877b-fcf4-4428-a11f-cea3c4de4b0c)
+
+Click on Create things under Things
+Depending on whether u are connecting to one device or multiple devices, choose the relevent option. For this setup, we will focus on configuring each individual thing
+After clicking on Create single thing, enter the name you want to represent the device and leave the remaining default configurations as it is
+
+![image](https://github.com/eg4301/Agritech/assets/50872679/1c692c3a-eeea-454f-8a39-16b53aae53f4)
+
+At the certificate page , either auto generate a cert if u have not got one yet or use an existing one. Make sure to store your generated certs details properly as they will not be shown again
+
+![image](https://github.com/eg4301/Agritech/assets/50872679/df70fe68-1506-486a-ac29-0e881be61502)
+
+In your esp32 board code, attach the certificates in the relevant section and test the connection. You have successfully connected a device to IOT core.
+
 Define rules in IoT Core to route incoming messages from your sensors to the appropriate AWS services. Create a rule that directs messages to DynamoDB.
 
 [IoT Core Rules Documentation](https://docs.aws.amazon.com/iot/latest/developerguide/iot-create-rule.html)
+
+![image](https://github.com/eg4301/Agritech/assets/50872679/3965e499-4943-4d36-b590-a7731e904288)
+
+Under Routes, configure the route from the mqtt broker to the database
+
 
 Configure your IoT sensors to communicate with AWS IoT Core. Update the firmware or settings on your sensors to publish data to the IoT topics you defined in the rules.
 
