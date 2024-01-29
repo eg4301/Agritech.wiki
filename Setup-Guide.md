@@ -53,10 +53,21 @@ Create a DynamoDB table to store data from your IoT sensors. Define the necessar
 
 [DynamoDB Documentation](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html)
 
+![image](https://github.com/eg4301/Agritech/assets/50872679/3a82916b-90d4-496b-acfd-440c08832064)
+Click on Create Table 
+Input your table name and customize the configuration as per your needs, for this setup, we can leave it in the default configuration
+Set up the Partition key and Sort key based on the parameters (e.g. timestamp, MAC address)
+Important Note: the API gateway later requires the sort key to sort the entries
+![image](https://github.com/eg4301/Agritech/assets/50872679/e2e0e29e-f03d-42b8-a147-29f703b8aed2)
+
+
 ### 3. Lambda Function
-Set up a Lambda function to process incoming data from IoT Core and insert it into the DynamoDB table. Attach the Lambda function to the IoT Core rule.
+Set up a Lambda function to process incoming data from IoT Core and insert it into the DynamoDB table. Attach the Lambda function to the IoT Core rule. Setup DynamoDB Streams to transmit new images as the trigger and send them to opensearch domain.
 
 [AWS Lambda Documentation](https://docs.aws.amazon.com/lambda/latest/dg/getting-started.html)
+
+![image](https://github.com/eg4301/Agritech/assets/50872679/5b2c5556-2ae2-4cdd-a2b2-74f2c84b1261)
+
 
 ### 4. OpenSearch Domain
 
