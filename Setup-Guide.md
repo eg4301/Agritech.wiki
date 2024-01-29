@@ -1,8 +1,4 @@
-# Hardware
-
-WIP  
-
-# Software (AWS)
+# Software 
 
 ### Introduction
 Building an end-to-end solution for IoT sensing broadly features 2 steps
