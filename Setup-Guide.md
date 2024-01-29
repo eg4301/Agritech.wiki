@@ -9,7 +9,7 @@ Building an end-to-end solution for IoT sensing broadly features 2 steps
 1. Integrating IoT sensor data from a broker to an online database
 2. Displaying data from the online database on a Dashboard 
 
-These steps can be achieved by utilising five AWS services: IoT Core for device communication, DynamoDB for data storage, Lambda for serverless computation, OpenSearch Domain for search indexing, and OpenSearch Dashboard for data visualisation. The corresponding codes associated with these steps can be found [here](https://github.com/eg4301/Agritech) and can be modified for your own usage.
+These steps can be achieved by utilising **five** AWS services: **IoT Core** for device communication, **DynamoDB** for data storage, **Lambda Function** for serverless computation, **OpenSearch Domain** for search indexing, and **OpenSearch Dashboard** for data visualisation. The corresponding codes associated with these steps can be found [here](https://github.com/eg4301/Agritech) and can be modified for your own usage.
 
 
 ## Table of Contents
