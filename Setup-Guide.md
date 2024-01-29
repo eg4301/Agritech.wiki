@@ -15,7 +15,7 @@ These steps can be achieved by utilising **five** AWS services: **IoT Core** for
 ## Table of Contents
 1. IOT Core
 2. DynamoDB
-3. Lamda Functions
+3. Lambda Functions
 4. Opensearch Domain
 5. Dashboard Customization
 6. Test the Setup
