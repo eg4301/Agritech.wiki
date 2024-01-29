@@ -5,7 +5,9 @@ WIP
 # Software (AWS)
 
 ### Introduction
-The software guide features a two-pronged approach - integrating IoT sensor data from AWS IoT core to a DynamoDB table, before subsequently indexing and displaying that data on AWS OpenSearch to build a fully customizable dashboard. The guide comprises 5 sections - IoT Core, DynamoDB, Lambda Function, OpenSearch Domain and OpenSearch Dashboard.
+The software guide broadly encompasses 2 parts 
+1. [Integrating IoT sensor data from AWS IoT core to a DynamoDB table] 
+2. [Displaying DynamoDB data onto OpenSearch Dashboards]. The guide comprises 5 sections - IoT Core, DynamoDB, Lambda Function, OpenSearch Domain and OpenSearch Dashboard.
 
 You can also reference and modify the code used in our reference design under GitHub for your own usage.
 
