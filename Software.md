@@ -1,5 +1,3 @@
-# Software 
-
 ### Introduction
 Building an end-to-end solution for IoT sensing broadly features 2 steps
 1. Integrating IoT sensor data from a broker to an online database
