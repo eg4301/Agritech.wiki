@@ -17,9 +17,7 @@ You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design)
 ### Electrical Subsystems 
 <!-- Refer to [this page](https://github.com/eg4301/Agritech/wiki/1.1-Hardware#subsystem-guide) for explanations and help regarding the subsystems. -->
 
-
-
-[IS401_Sampling_Chamber_001](../blob/main/Diagrams/Ref%20design/IS401_Sampling_Chamber_001.pdf)
+* [IS401_Sampling_Chamber_001](../blob/main/Diagrams/Ref%20design/IS401_Sampling_Chamber_001.pdf)
 
 ### Bill of Materials
 [You can find the full BOM here](../blob/main/BOM.xlsx)
