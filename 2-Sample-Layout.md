@@ -13,6 +13,13 @@ The purpose of this set up is to find the **optimum nutrition** required by your
   
 You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design) under **Rooftop Testing Setup 1**, and turn on and off layers using `CTRL + SHIFT + L`.
 
+
+### Electrical Subsystems 
+
+Refer to [this page] for explanations and help regarding the subsystems.
+
+[IS401_Sampling_Chamber_001](../blob/main/Diagrams/Ref%20design/IS401_Sampling_Chamber_001.pdf)
+
 ### Bill of Materials
 [You can find the full BOM here](../blob/main/BOM.xlsx)
 
@@ -25,6 +32,8 @@ You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design)
 |  |  | Use conditions | Whether it is soil-based sensor or water-based sensor |
 | Pump | Peristaltic Pump | Flowrate | Whether flowrate is sufficient for dripper output in system |
 | Others | Dripper | Flowrate | Dripper flowrate, for resolution of data |
+
+
 
 
 
