@@ -4,16 +4,16 @@ Welcome to the wiki page for using the code in this Github Repository!
 
 There are reference designs for a sensor setup, an actuation setup and a calibrations setup. Each reference design includes a [Bill of Materials](https://github.com/eg4301/Agritech/wiki/2-Sample-Layout#bill-of-materials) (BOM), [System Architecture](## "Overall structure of the system") and step-by-step guides to assemble and install the required code on each part of the design.
 
-## Reference Designs:
+## Reference Design:
 
 
-### Sensor Setup       (Link)
-Uses sensors with RS485, I2C and Analog protocols that are hard-wired to ESP32 microcontrollers. ESP-Now, ESP-LR and MQTT messaging protocols are used to transport sensor data to AWS Cloud and stored on DynamoDB to be displayed on a webapp.
+### Hardware       (Link)
+Sensors with RS485, I2C and Analog protocols that are hard-wired to ESP32 microcontrollers. An explanation of the protocol for the sensors as well as the a couple recommended pump types is provided here.
 
-### Actuation Setup    (Link)
-To be updated
+### Firmware    (Link)
+ESP32 microcontrollers need firmware to interact with the sensors and the internet. A guide to install the firmware and some explanation of the code is provided here.
 
-### Calibrations Setup (Link)
-To be updated
+### Software (Link)
+Setting up the online storage and display allows for easy data collection, retrieval, export and analysis. A guide for these steps are provided here.
 
 
