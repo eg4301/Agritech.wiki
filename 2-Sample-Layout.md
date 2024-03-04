@@ -7,7 +7,7 @@ Our system will consist of a testing set-up to optimise growth nutrient requirem
 3. [Testing Setup (Hydroponic)](##-testing-setup-(hydroponic))
 4. [Auto-dosing Setup (Hydroponic)](##-auto-dosing-setup-(hydroponic))
 
-## Testing Setup (Soil)
+## Sample Design
 ![embed](https://github.com/eg4301/Agritech/assets/117057748/df737ca7-9be0-45a1-b464-e7584da2207f)
 The purpose of this set up is to find the **optimum nutrition** required by your crop by your **soil type**, at various **stages** of plant growth.   
   
