@@ -33,11 +33,3 @@ You can find the draw.io of this file [here](../blob/main/Diagrams/Ref%20design)
 | Others | Dripper | Flowrate | Dripper flowrate, for resolution of data |
 
 
-
-
-
-## Auto-dosing Setup (Soil)
-
-## Testing Setup (Hydroponic)
-
-## Auto-dosing Setup (Hydroponic)
