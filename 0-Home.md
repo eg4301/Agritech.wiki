@@ -10,7 +10,7 @@ There are reference designs for a sensor setup, an actuation setup and a calibra
 ### Hardware       (Link)
 Sensors with RS485, I2C and Analog protocols that are hard-wired to ESP32 microcontrollers. An explanation of the protocol for the sensors as well as the a couple recommended pump types is provided here.
 
-### Firmware    (Link)
+### [Firmware](https://github.com/eg4301/Agritech/wiki/1.2-Firmware)
 ESP32 microcontrollers need firmware to interact with the sensors and the internet. A guide to install the firmware and some explanation of the code is provided here.
 
 ### Software (Link)
