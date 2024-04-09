@@ -16,4 +16,5 @@ ESP32 microcontrollers need firmware to interact with the sensors and the intern
 ### [Software v1](https://github.com/eg4301/Agritech/wiki/1.3-Software)
 Setting up the online storage and dashboard display allows easy data collection, retrieval, export and analysis. A guide for these steps is provided here.
 
-
+### [Software v2](https://github.com/eg4301/Agritech/wiki/1.4-Software)
+Setting up the online storage and dashboard display allows easy data collection, retrieval, export and analysis. A guide for these steps is provided here.
