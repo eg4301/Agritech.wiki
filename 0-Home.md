@@ -13,7 +13,7 @@ Sensors with RS485, I2C and Analog protocols that are hard-wired to ESP32 microc
 ### [Firmware](https://github.com/eg4301/Agritech/wiki/1.2-Firmware)
 ESP32 microcontrollers need firmware to interact with the sensors and the internet. A guide to installing the firmware and some code explanations is provided here.
 
-### [Software v1](https://github.com/eg4301/Agritech/wiki/1.3-Software)
+### [Software v1](https://github.com/eg4301/Agritech/wiki/1.3-Software-v1)
 Setting up the online storage and dashboard display allows easy data collection, retrieval, export and analysis. A guide for these steps is provided here.
 
 ### [Software v2](https://github.com/eg4301/Agritech/wiki/1.4-Software)
