@@ -5,7 +5,8 @@ Welcome to the wiki page for using the code in this Github Repository!
 
 There are reference designs for a sensor setup, an actuation setup and a calibrations setup. Each reference design includes a [Bill of Materials](https://github.com/eg4301/Agritech/wiki/2-Sample-Layout#bill-of-materials) (BOM), [System Architecture](## "Overall structure of the system") and step-by-step guides to assemble and install the required code on each part of the design.
 
-![image](https://github.com/eg4301/Agritech/assets/142641835/cfd28e71-cf94-43f3-831e-065e92904722)
+<img width="1800" alt="Screenshot 2024-04-22 at 2 02 46 PM" src="https://github.com/eg4301/Agritech/assets/142641835/5f61342c-627d-4f0a-b62e-49d2ed9c4bf6">
+
 
 ## Reference Design:
 
